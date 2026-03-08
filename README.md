@@ -32,6 +32,11 @@ My Data Structure codes, homeworks and exercises written in C.
 |------|-------------|
 | [sorting.c](SortingAlgorithms/sorting.c) | Bubble Sort, Selection Sort, Insertion Sort, Merge Sort, Quick Sort |
 
+### [homework\_0](homework_0/)
+| File | Description |
+|------|-------------|
+| [getprimenum.c](homework_0/getprimenum.c) | `is_prime` via trial division with `sqrt`, print/count all primes up to N |
+
 ---
 
 ## Build & Run
@@ -49,3 +54,9 @@ gcc -Wall -Wextra -o <output> <file>.c
 gcc -Wall -Wextra -o bst BinarySearchTree/bst.c
 ./bst
 ```
+
+> **Note — math library (`-lm`):** Files that use `sqrt()` or other functions from `<math.h>` must be linked with `-lm`:
+> ```bash
+> gcc -Wall -Wextra -g -o get homework_0/getprimenum.c -lm
+> ```
+> Omitting `-lm` causes an `undefined reference to 'sqrt'` linker error.
